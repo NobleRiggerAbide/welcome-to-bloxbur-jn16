@@ -1,4 +1,4 @@
-#  
+#  welcome to bloxburg Script automatic is the best welcome to bloxburg Script, featuring no cooldown and auto-collect. Safe and powerful for all your
 
 
 
